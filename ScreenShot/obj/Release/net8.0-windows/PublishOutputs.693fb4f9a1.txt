@@ -1,0 +1,5 @@
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\publish\ScreenShot.exe
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\publish\ScreenShot.dll
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\publish\ScreenShot.deps.json
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\publish\ScreenShot.runtimeconfig.json
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\publish\ScreenShot.pdb

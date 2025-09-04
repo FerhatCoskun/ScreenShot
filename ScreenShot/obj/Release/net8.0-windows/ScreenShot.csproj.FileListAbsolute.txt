@@ -1,0 +1,16 @@
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.Form1.resources
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.csproj.GenerateResource.cache
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.AssemblyInfoInputs.cache
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.AssemblyInfo.cs
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.csproj.CoreCompileInputs.cache
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\ScreenShot.exe
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\ScreenShot.deps.json
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\ScreenShot.runtimeconfig.json
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\ScreenShot.dll
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\bin\Release\net8.0-windows\ScreenShot.pdb
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.dll
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\refint\ScreenShot.dll
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.pdb
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ScreenShot.genruntimeconfig.cache
+C:\Users\TCFECOSKUN\source\repos\ScreenShot\ScreenShot\obj\Release\net8.0-windows\ref\ScreenShot.dll
